@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6fb;
+  color: #222;
+}
+
+.app-header {
+  text-align: center;
+  padding: 24px 16px;
+  background: #1f3c88;
+  color: white;
+}
+
+.app-header h1 {
+  margin-bottom: 8px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.form-panel,
+.preview-panel {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.form-panel h2 {
+  margin-bottom: 16px;
+  color: #1f3c88;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 14px;
+}
+
+input,
+textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #1f3c88;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+button {
+  border: none;
+  padding: 11px 16px;
+  border-radius: 8px;
+  background: #1f3c88;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button.secondary {
+  background: #777;
+}
+
+button.print {
+  background: #16803c;
+}
+
+.resume {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 26px;
+  min-height: 760px;
+}
+
+.resume-header {
+  text-align: center;
+  border-bottom: 3px solid #1f3c88;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+}
+
+.resume-header h2 {
+  font-size: 30px;
+  color: #1f3c88;
+}
+
+.resume-header h3 {
+  margin-top: 6px;
+  color: #444;
+}
+
+.resume-header p {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.resume-section {
+  margin-bottom: 18px;
+}
+
+.resume-section h4 {
+  color: #1f3c88;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 8px;
+  padding-bottom: 4px;
+  text-transform: uppercase;
+}
+
+.resume-section p {
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+@media (max-width: 850px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .app-header,
+  .form-panel {
+    display: none;
+  }
+
+  .container {
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+
+  .preview-panel {
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .resume {
+    border: none;
+    min-height: auto;
+  }
+}

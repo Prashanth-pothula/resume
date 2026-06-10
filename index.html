@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume Creator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Resume Creator</h1>
+    <p>Fill your details and instantly preview your resume.</p>
+  </header>
+
+  <main class="container">
+    <section class="form-panel">
+      <h2>Enter Details</h2>
+      <form id="resumeForm">
+        <label>Full Name
+          <input type="text" id="name" placeholder="Your Name" required />
+        </label>
+
+        <label>Career Title
+          <input type="text" id="title" placeholder="Web Developer / Student" />
+        </label>
+
+        <label>Email
+          <input type="email" id="email" placeholder="yourmail@example.com" />
+        </label>
+
+        <label>Phone
+          <input type="text" id="phone" placeholder="9876543210" />
+        </label>
+
+        <label>Address
+          <input type="text" id="address" placeholder="City, State" />
+        </label>
+
+        <label>Profile Summary
+          <textarea id="summary" rows="4" placeholder="Write a short professional summary"></textarea>
+        </label>
+
+        <label>Education
+          <textarea id="education" rows="4" placeholder="B.Tech CSE - College Name - CGPA"></textarea>
+        </label>
+
+        <label>Skills
+          <textarea id="skills" rows="3" placeholder="HTML, CSS, JavaScript, Python"></textarea>
+        </label>
+
+        <label>Projects
+          <textarea id="projects" rows="5" placeholder="Project Name - Description"></textarea>
+        </label>
+
+        <label>Experience / Internship
+          <textarea id="experience" rows="4" placeholder="Company / Role / Work done"></textarea>
+        </label>
+
+        <label>Certificates
+          <textarea id="certificates" rows="3" placeholder="Certificate Name - Platform"></textarea>
+        </label>
+
+        <div class="buttons">
+          <button type="button" id="generateBtn">Generate Resume</button>
+          <button type="button" id="clearBtn" class="secondary">Clear</button>
+          <button type="button" id="printBtn" class="print">Print / Save PDF</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="preview-panel">
+      <div id="resumePreview" class="resume">
+        <div class="resume-header">
+          <h2 id="previewName">Your Name</h2>
+          <h3 id="previewTitle">Career Title</h3>
+          <p id="previewContact">Email | Phone | Address</p>
+        </div>
+
+        <div class="resume-section">
+          <h4>Profile Summary</h4>
+          <p id="previewSummary">Your summary will appear here.</p>
+        </div>
+
+        <div class="resume-section">
+          <h4>Education</h4>
+          <p id="previewEducation">Your education details will appear here.</p>
+        </div>
+
+        <div class="resume-section">
+          <h4>Skills</h4>
+          <p id="previewSkills">Your skills will appear here.</p>
+        </div>
+
+        <div class="resume-section">
+          <h4>Projects</h4>
+          <p id="previewProjects">Your projects will appear here.</p>
+        </div>
+
+        <div class="resume-section">
+          <h4>Experience / Internship</h4>
+          <p id="previewExperience">Your experience will appear here.</p>
+        </div>
+
+        <div class="resume-section">
+          <h4>Certificates</h4>
+          <p id="previewCertificates">Your certificates will appear here.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
